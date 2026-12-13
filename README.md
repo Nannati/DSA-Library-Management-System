@@ -28,6 +28,10 @@ The Book Management System provides both user and staff interfaces to manage a l
 - Filter Books (By Publisher, Language, Page Count)
 - Rate Books & Get Recommendations
 
+## Project Report
+
+The full project report is in [final_veriyapilari.pdf](final_veriyapilari.pdf).
+
 ## Data Structures Used
 
 - **Singly Linked List**: For basic book management
@@ -41,22 +45,22 @@ The Book Management System provides both user and staff interfaces to manage a l
 ## Building and Running
 
 ### Prerequisites
-- C++ Compiler (C++17 or later)
-- Make
+- Windows with [MinGW-w64](https://www.mingw-w64.org/) (`g++` and `mingw32-make`) on your PATH
+- A C++17 compiler
 
-### Compilation
-```bash
-make
+### Build and run
+```powershell
+mingw32-make          # compiles into lib/ and bin/, then starts the program
 ```
 
-### Running
-```bash
-make run
+### Build only
+```powershell
+mingw32-make build
 ```
 
-### Cleaning
-```bash
-make clean
+### Clean
+```powershell
+mingw32-make clean
 ```
 
 ## Project Structure
@@ -83,3 +87,7 @@ make clean
 2. Sign up as a staff or user
 3. Log in with your credentials
 4. Navigate through the menus to use the system features 
+
+## License
+
+This project is released under the [MIT License](LICENSE).
