@@ -2,6 +2,8 @@
 
 A comprehensive library management system implemented in C++ that uses various data structures to manage book borrowing, returning, reservations, and evaluations.
 
+> 🎓 **School project** for the Data Structures course.
+
 ## Project Overview
 
 The Book Management System provides both user and staff interfaces to manage a library. It implements five interconnected modules using different data structures:
